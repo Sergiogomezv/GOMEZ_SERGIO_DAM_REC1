@@ -6,7 +6,7 @@ public class MotorFactory {
     public static final String MARIADB = "MARIADB";
     public static final String SQLSERVER = "SQLSERVER";
 
-    public static PostgreMotorSQL create(
+    public static Object create(
             String motor) {
 
         switch (motor) {
@@ -21,7 +21,7 @@ public class MotorFactory {
                         "Motor no soportado");
             case MARIADB:
 
-                return new MariaDBMotorSQL();
+                return null;
 
         }
     }

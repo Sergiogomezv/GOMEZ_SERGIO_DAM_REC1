@@ -1,9 +1,6 @@
 package motores;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.Statement;
+import java.sql.*;
 
 public abstract class MotorSQL {
 
@@ -105,4 +102,8 @@ public abstract class MotorSQL {
                     e.getMessage());
         }
     }
-}
+
+    public CallableStatement getPS() {
+
+        return null;}
+    }

@@ -2,9 +2,11 @@ package motores;
 
 import java.sql.DriverManager;
 
-public class PostgreMotorSQL {
+public class PostgreMotorSQL
+        extends MotorSQL {
+
     private static final String URL =
-            "jdbc:mariadb://database-1.cw6bcbrsda5l.us-east-1.rds.amazonaws.com:3306/admin";
+            "jdbc:postgresql://database-2.cw6bcbrsda5l.us-east-1.rds.amazonaws.com:5432/postgres";
 
     private static final String USER =
             "postgres";
@@ -13,9 +15,9 @@ public class PostgreMotorSQL {
             "12345678";
 
     private static final String DRIVER =
-            "org.mariadb.jdbc.Driver";
+            "org.postgresql.Driver";
 
-    public void MariaDBMotorSQL(){
+    public PostgreMotorSQL(){
 
         super(
                 URL,
